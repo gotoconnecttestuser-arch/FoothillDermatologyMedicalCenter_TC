@@ -6,14 +6,13 @@ These SMS Terms and Conditions apply to the Foothill Dermatology Medical Center 
 
 ## Program Description
 
-When you consent to receive text messages from Foothill Dermatology Medical Center, we may send you customer-care messages, including:
+By opting in to receive SMS messages from Foothill Dermatology Medical Center, you agree to receive customer care messages.
 
-- Appointment reminders.
-- Scheduling updates.
-- Office notifications.
-- Responses to your inquiries.
-
-Messages may be sent using an automated messaging system. This program is not intended for promotional or marketing messages.
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Opt-out: Reply STOP to unsubscribe at any time.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/FoothillDermatologyMedicalCenter_PP
+Message and data rates may apply.
 
 ## Consent
 
